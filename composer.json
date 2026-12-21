@@ -1,0 +1,8 @@
+{
+  "name": "jenjohnsjohn/laravel-multi-tenant-saas",
+  "license": "MIT",
+  "require": {
+    "php": "^8.3",
+    "illuminate/collections": "^12.0"
+  }
+}
